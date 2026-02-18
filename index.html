@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drill 2</title>
+    <style>
+        #display{
+
+        }
+    </style>
+</head>
+<body>
+    
+    <script>
+        const display = document.getElementById("results");
+        function displayMe(){
+            let num1= (document.getElemenetById("num1").value);
+            let num2= (document.getElemenetById("num2").value);
+            let operation= Number(document.getElementById("results").value);
+            let result;
+
+            if (operation === "add"){
+                result = num1+num2
+            }
+            else if (operation === "sub"){
+                result = num1-num2
+            }
+            else if (operation === "mul"){
+                result = num1*num2
+            }
+            else if (operation === "div"){
+                if(num2 === 0){
+                    alert("Cannot Divide by zero")
+                    return;
+                }
+                result = num1/num2
+            }
+            alert("The result is: "+ result);
+        }
+    </script>
+
+        <h2>Basic Calculator 2.0</h2>
+        <label for="number">Enter Number 1</label>
+        <input type="number" id="num1"><br>
+        <label for="number">Enter Number 2</label>
+        <input type="number" id="num2"><br>
+        <label for="dropdown">Choose Operation</label>
+		<select id="dropdown" name="dropdown">
+			<option value="N/As">N/A</option>
+            <option id="operation">Addition</option>
+            <option id="operation">Subtraction</option>
+            <option id="operation">Multiplication</option>
+            <option id="operation">Division</option>
+            <br>
+            
+</body>
+</html>
